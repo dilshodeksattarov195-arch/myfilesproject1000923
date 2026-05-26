@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productrender",
+        "uuid": 8168550,
+        "checksum": "azm1c"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
